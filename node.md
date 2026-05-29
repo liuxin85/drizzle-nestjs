@@ -11,3 +11,5 @@ npx drizzle-kit studio
 npm i @faker-js/faker
 
 npm run db:seed
+
+nest g res post --no-spec

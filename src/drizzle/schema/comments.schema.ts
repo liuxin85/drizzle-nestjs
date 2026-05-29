@@ -8,5 +8,7 @@ export const comments = pgTable('comments', {
   id: serial('id').primaryKey(),
   text: text('title').notNull(),
   authorId: integer('authorId').references(() => users.id),
-  postId: integer('postId').references(() => posts.id),
+  postId: integer('postId').references(() => posts.id, {
+    onDelete: 'cascade',
+  }),
 });
